@@ -60,7 +60,8 @@
         location: "",
         likes: 23,
         commentIds: [3]
-      },
+      }
+    },
     comments: {
       1: {
         id: 1,
