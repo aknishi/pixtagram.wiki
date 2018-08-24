@@ -1,3 +1,5 @@
+
+***
 Pixtagram is a clone of Instagram which is a social media that revolves around photos. Users are able to like and comment on each others photos. They can also "follow" people and their photo feed gets populated with the posts from the people they follow.
 
 ### 1. Hosting on Heroku
@@ -27,7 +29,7 @@ Pixtagram is a clone of Instagram which is a social media that revolves around p
 ### 7. Follow users and photo Feed
 * Logged in Users can follow any other user.
 * Each user has a photo feed that shows posts from the people they follow.
-
+---------------------------------------------------------------------------------------------------
 ### 8. Bonus - Hastags and Messaging
 * Users can add hashtags in the body of their posts that become links to other other similar photos
 * Users can send messages to other users.
@@ -35,3 +37,4 @@ Pixtagram is a clone of Instagram which is a social media that revolves around p
 ### 9. Production README and finishing touches
 * Production README for the project.
 * Finish up any final touches (css elements, bonus features, etc.
+***
