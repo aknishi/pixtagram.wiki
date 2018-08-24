@@ -9,10 +9,9 @@ Components:
     - SearchContainer
 
 Routes:
-/ 
+/ - feed (all posts from 'following' users)
 /login - login page
 /signup - sign up page
-/feed - all posts from 'following' users
 /posts/new -create a new post
 /posts/:postId - post show page
 /posts/:postId/edit - product edit page
