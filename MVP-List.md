@@ -6,7 +6,7 @@ Pixtagram is a clone of Instagram which is a social media that revolves around p
 
 ### 2. User Sign Up, Login
 * Users can sign up, sign in, and sign out.
-* Users cannot see posts without logging in
+* Users cannot see or upload posts without logging in
 
 ### 3.Posts
 * Logged in Users can create posts.
