@@ -10,7 +10,9 @@
         passwordDigest: "hashedpass123",
         sessionToken: "urlsafe123456",
         profile_photo: "will_work_on_this_later.jpg",
-        postIds: [1,3]
+        postIds: [1,3],
+        followersIds: [2,3],
+        followingIds: [2,3]
         },
       2: {
         id: 2,
@@ -20,7 +22,9 @@
         passwordDigest: "hashedpass123",
         sessionToken: "urlsafe123456",
         profile_photo: "will_work_on_this_later.jpg",
-        postIds: [2]
+        postIds: [2],
+        followersIds: [3]
+        followingIds: [1,3]
       },
       3: {
         id: 3,
@@ -30,7 +34,9 @@
         passwordDigest: "hashedpass123",
         sessionToken: "urlsafe123456",
         profile_photo: "will_work_on_this_later.jpg",
-        postIds: []
+        postIds: [],
+        followersIds: [1]
+        followingIds: [1,2]
       }
     },
     posts: {
