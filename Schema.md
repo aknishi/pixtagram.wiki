@@ -11,6 +11,7 @@
 
 * Users have many posts, and many comments.
 * User also have many liked_posts through posts.
+* Users follow many users, as well as have many followers.
 
 ## Posts
 |     Column      |  Data-Type  |           Details             |
