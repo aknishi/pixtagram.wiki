@@ -16,3 +16,11 @@
 * GET /api/posts/:id/edit
 * PATCH /api/posts/:id/
 * DELETE /api/posts 
+### likes
+* POST /api/likes
+* DELETE /api/likes 
+### comments
+* POST /api/comments
+* GET /api/comments 
+* GET /api/comments/:id
+* DELETE /api/comments 
