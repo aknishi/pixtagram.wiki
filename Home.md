@@ -1,4 +1,4 @@
-**## Welcome to the photogram wiki!**
+## Welcome to the photogram wiki!
 
 * [MVP-List](https://github.com/aknishi/photogram/wiki/MVP-List)
 * Schema
