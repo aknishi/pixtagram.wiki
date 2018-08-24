@@ -1,4 +1,4 @@
-Pixtagram is a clone of Instagram that centers around photos. Users are able to like and comment on each others photos. They can also "follow" people and their photo feed gets populated with the posts from the people they follow.
+Pixtagram is a clone of Instagram which is a social media that revolves around photos. Users are able to like and comment on each others photos. They can also "follow" people and their photo feed gets populated with the posts from the people they follow.
 
 ### 1. Hosting on Heroku
 
