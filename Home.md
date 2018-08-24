@@ -2,6 +2,6 @@
 
 * [MVP-List](https://github.com/aknishi/photogram/wiki/MVP-List)
 * [Schema](https://github.com/aknishi/photogram/wiki/Schema)
-* Backend Routes
+* [Backend Routes](https://github.com/aknishi/pixtagram/wiki/Backend-Routes)
 * Frontend Routes
 * State Shape
