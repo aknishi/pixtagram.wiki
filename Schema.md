@@ -17,7 +17,6 @@
 |     Column      |  Data-Type  |           Details             |
 | --------------- | ----------- | ----------------------------- |
 | id              | integer     | not null, primary_key, unique |
-| photo           | img         | not null                      |
 | body            | text        |                               |
 | location        | string      |                               |
 | user_id         | integer     | not null, index, foreign_key  |
