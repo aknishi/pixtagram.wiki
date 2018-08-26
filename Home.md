@@ -1,6 +1,6 @@
 ## Welcome to the PIXTAGRAM wiki!
 
-[Live demo!](https://pixtagram.herokuapp.com/#/)
+[PIXTRAGRAM demo link!](https://pixtagram.herokuapp.com/#/)
 
 * [MVP-List](https://github.com/aknishi/photogram/wiki/MVP-List)
 * [Schema](https://github.com/aknishi/photogram/wiki/Schema)
