@@ -2,6 +2,7 @@
 |     Column      |  Data-Type  |           Details             |
 | --------------- | ----------- | ----------------------------- |
 | id              | integer     | not null, primary_key, unique |
+| name            | string      | not null, unique, indexed     |
 | username        | string      | not null, unique, indexed     |
 | email           | string      | not null, unique, indexed     |
 | profile_photo   | img         |                               |
