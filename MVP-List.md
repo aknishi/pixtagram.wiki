@@ -18,7 +18,6 @@ Pixtagram is a clone of Instagram which is a social media that revolves around p
 
 ### 5.Likes
 * Logged in Users can like any post.
-* Logged in users can like any comment.
 * Photos display a heart when double-clicked.
 
 ### 6. Comments
