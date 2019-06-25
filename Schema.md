@@ -21,7 +21,6 @@
 | location        | string      |                               |
 | user_id         | integer     | not null, index, foreign_key  |
 | date_created	  | integer	| not null                      |
-| like_count	  | integer	| default: 0, not null          |
 
 * Posts belong to a user and have many likes and many comments.
 
