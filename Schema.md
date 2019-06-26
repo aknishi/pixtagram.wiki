@@ -61,6 +61,4 @@
 | read              | boolean     | not null, default false       |
 | date_created	    | integer	  | not null                      |
 
-
-
 * A notification belongs to a Users as both receiver and creator.
