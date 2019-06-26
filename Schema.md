@@ -56,10 +56,11 @@
 | id                | integer     | not null, primary_key, unique |
 | creator_id        | integer     | not null, index, foreign_key  |
 | receiver_id       | integer     | not null, index, foreign_key  |
-| post_id           | integer     | not null, index, foreign_key  |
+| post_id           | integer     |                               |
 | notification_type | string      | not null                      |
+| read              | boolean     | not null, default false       |
 | date_created	    | integer	  | not null                      |
 
 
-* A comment belongs to a user and to a post. 
-* A comment can have many replies which are also comments, i.e. a comment can belong to a parent comment.
+
+* A notification belongs to a Users as both receiver and creator.
